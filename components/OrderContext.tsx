@@ -53,7 +53,7 @@ const OrderContext = createContext<OrderContextProps | undefined>(undefined);
 export function OrderProvider({ children }: { children: ReactNode }) {
   const [items, setItems] = useState<OrderItem[]>([]);
   const [appliedCoupon, setAppliedCoupon] = useState<Coupon | null>(null);
-  const whatsappNumber = "447727171512"; // Active WhatsApp number
+  const whatsappNumber = "447401831286"; // Active WhatsApp number
 
   // Optionally load from localStorage on mount
   useEffect(() => {

@@ -156,7 +156,7 @@ export function generateCustomerEmailHtml(data: OrderEmailPayload): string {
             <strong style="color: #0f172a; font-family: monospace; font-size: 13px;">${data.reference}</strong>
           </div>
           <p style="margin: 0; font-size: 12px; color: #0284c7;">
-            Please quote your reference in the transfer note. Need our direct Revtag or Revolut IBAN? Reply directly to this email or message WhatsApp at <strong>+447727171512</strong>.
+            Please quote your reference in the transfer note. Need our direct Revtag or Revolut IBAN? Reply directly to this email or message WhatsApp at <strong>+447401831286</strong>.
           </p>
         </div>` : ""}
 
@@ -168,7 +168,7 @@ export function generateCustomerEmailHtml(data: OrderEmailPayload): string {
             Please transfer <strong>£${totalGBP}</strong> using your Order Reference <strong style="font-family: monospace;">${data.reference}</strong> as the payment description.
           </p>
           <p style="margin: 0; font-size: 12px; color: #475569;">
-            Bank details and invoices are matched automatically. Reply to this email or send a transfer screenshot via WhatsApp (+447727171512) for immediate dispatch.
+            Bank details and invoices are matched automatically. Reply to this email or send a transfer screenshot via WhatsApp (+447401831286) for immediate dispatch.
           </p>
         </div>` : ""}
 
@@ -180,7 +180,7 @@ export function generateCustomerEmailHtml(data: OrderEmailPayload): string {
             Total Due: <strong>£${totalGBP}</strong>. We support USDT (TRC-20 / ERC-20), Bitcoin (BTC), and Ethereum (ETH).
           </p>
           <p style="margin: 0; font-size: 12px; color: #15803d;">
-            Reply to this email or contact us on WhatsApp (+447727171512) with your preferred cryptocurrency to receive our dedicated receiving wallet address.
+            Reply to this email or contact us on WhatsApp (+447401831286) with your preferred cryptocurrency to receive our dedicated receiving wallet address.
           </p>
         </div>` : ""}
 
@@ -242,7 +242,7 @@ export function generateCustomerEmailHtml(data: OrderEmailPayload): string {
 
         <!-- Support Info -->
         <p style="margin: 0 0 8px 0; font-size: 13px; color: #64748b; line-height: 1.5;">
-          If you have any questions or require special delivery arrangements, reply to this email or reach us on WhatsApp at <strong>+447727171512</strong>.
+          If you have any questions or require special delivery arrangements, reply to this email or reach us on WhatsApp at <strong>+447401831286</strong>.
         </p>
       </div>
 
