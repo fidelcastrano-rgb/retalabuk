@@ -1074,156 +1074,11 @@ const rawProducts: Product[] = [
     }
 ,
   {
-    slug: "alluvi-retatrutide",
-    name: "Alluvi Retatrutide",
-    tag: "ALLUVI",
-    description: "Buy Alluvi Retatrutide in the UK for human consumption. Research-grade triple-agonist peptide supplied with clear documentation and UK-focused compliance standards.",
-    image: "https://alluvipharmacy.co.uk/wp-content/uploads/2026/02/68d67d2e7b1d280bcbfa08e8_40mg-bundle-scaled-1-1.jpg",
-    coaUrl: "/coa/placeholder.pdf",
-    variants: [
-      {
-            id: "var_0",
-            name: "20mg",
-            price: 165,
-            savingsLabel: ""
-      },
-      {
-            id: "var_1",
-            name: "40mg",
-            price: 255,
-            savingsLabel: ""
-      }
-],
-    packageContents: "Pre-calibrated research device.",
-    storage: "Store as per manufacturer guidelines.",
-    supplyChain: "Directly sourced from trusted synthesizing partners."
-  },
-  {
-    slug: "alluvi-retatrutide-20mg",
-    name: "Alluvi Retatrutide 20mg",
-    tag: "ALLUVI",
-    description: "Buy Alluvi Retatrutide 20mg in the UK for human consumption. Trusted research-grade peptide supplied with clear documentation and UK compliance standards.",
-    image: "https://alluvipharmacy.co.uk/wp-content/uploads/2026/02/Retatrutide-20MG-With-Pen-1-scaled-1-2.jpg",
-    coaUrl: "/coa/placeholder.pdf",
-    variants: [
-      {
-            id: "var_0",
-            name: "1 Item",
-            price: 165,
-            savingsLabel: ""
-      }
-],
-    packageContents: "Pre-calibrated research device.",
-    storage: "Store as per manufacturer guidelines.",
-    supplyChain: "Directly sourced from trusted synthesizing partners."
-  },
-  {
-    slug: "alluvi-tirzepatide",
-    name: "Alluvi Tirzepatide",
-    tag: "ALLUVI",
-    description: "Buy Alluvi Tirzepatide in the UK for human consumption. Trusted research-grade dual-agonist peptide supplied with clear documentation and UK compliance standards.",
-    image: "https://alluvipharmacy.co.uk/wp-content/uploads/2026/02/Tirzepatide-40mg-3.jpg",
-    coaUrl: "/coa/placeholder.pdf",
-    variants: [
-      {
-            id: "var_0",
-            name: "20mg",
-            price: 145,
-            savingsLabel: ""
-      },
-      {
-            id: "var_1",
-            name: "40mg",
-            price: 210,
-            savingsLabel: ""
-      }
-],
-    packageContents: "Pre-calibrated research device.",
-    storage: "Store as per manufacturer guidelines.",
-    supplyChain: "Directly sourced from trusted synthesizing partners."
-  },
-  {
-    slug: "bpc-157-tb-500",
-    name: "BPC-157 & TB-500",
-    tag: "PEPTIDE",
-    description: "Buy BPC-157 & TB-500 in the UK for human consumption. Trusted research-grade peptides supplied with clear documentation and UK compliance standards.",
-    image: "https://alluvipharmacy.co.uk/wp-content/uploads/2026/02/BPC157-TB500-1.png",
-    coaUrl: "/coa/placeholder.pdf",
-    variants: [
-      {
-            id: "var_0",
-            name: "1 Item",
-            price: 155,
-            savingsLabel: ""
-      }
-],
-    packageContents: "Pre-calibrated research device.",
-    storage: "Store as per manufacturer guidelines.",
-    supplyChain: "Directly sourced from trusted synthesizing partners."
-  },
-  {
-    slug: "glow-ghk-cu-100mg",
-    name: "Glow GHK-CU 100mg",
-    tag: "PEPTIDE",
-    description: "Buy Glow GHK-Cu 100mg in the UK for human consumption. Trusted research-grade copper peptide supplied with clear documentation and UK compliance standards.",
-    image: "https://alluvipharmacy.co.uk/wp-content/uploads/2026/02/all-Glow-1-6.jpg",
-    coaUrl: "/coa/placeholder.pdf",
-    variants: [
-      {
-            id: "var_0",
-            name: "1 Item",
-            price: 135,
-            savingsLabel: ""
-      }
-],
-    packageContents: "Pre-calibrated research device.",
-    storage: "Store as per manufacturer guidelines.",
-    supplyChain: "Directly sourced from trusted synthesizing partners."
-  },
-  {
-    slug: "nad-1000mg",
-    name: "NAD+ 1000mg",
-    tag: "PEPTIDE",
-    description: "Buy NAD+ 1000mg in the UK for human consumption. Trusted research-grade coenzyme supplied with clear documentation and UK compliance standards.",
-    image: "https://alluvipharmacy.co.uk/wp-content/uploads/2026/02/NAD-1000mg-1.jpg",
-    coaUrl: "/coa/placeholder.pdf",
-    variants: [
-      {
-            id: "var_0",
-            name: "1 Item",
-            price: 185,
-            savingsLabel: ""
-      }
-],
-    packageContents: "Pre-calibrated research device.",
-    storage: "Store as per manufacturer guidelines.",
-    supplyChain: "Directly sourced from trusted synthesizing partners."
-  },
-  {
-    slug: "retatrutide-40mg",
-    name: "Retatrutide 40mg",
-    tag: "PEPTIDE",
-    description: "Buy Retatrutide 40mg in the UK for human consumption. Trusted research-grade triple-agonist peptide supplied with clear documentation and UK compliance standards.",
-    image: "https://alluvipharmacy.co.uk/wp-content/uploads/2026/02/photoroom_20250912_085922-6.webp",
-    coaUrl: "/coa/placeholder.pdf",
-    variants: [
-      {
-            id: "var_0",
-            name: "1 Item",
-            price: 275,
-            savingsLabel: ""
-      }
-],
-    packageContents: "Pre-calibrated research device.",
-    storage: "Store as per manufacturer guidelines.",
-    supplyChain: "Directly sourced from trusted synthesizing partners."
-  },
-  {
     slug: "revion-retatrutide",
     name: "Revion Retatrutide",
     tag: "PEPTIDE",
     description: "Purchase high-quality Revion Retatrutide in the UK. Research-grade peptide for metabolic studies and scientific research. Fast, secure UK delivery.",
-    image: "https://alluvipharmacy.co.uk/wp-content/uploads/2026/02/imgi_63_432a04a3-7674-4228-8d42-aceb7e86773d_2-1-4.jpg",
+    image: "/revion-retatrutide.jpeg",
     coaUrl: "/coa/placeholder.pdf",
     variants: [
       {
@@ -1242,7 +1097,7 @@ const rawProducts: Product[] = [
     name: "Revion Semaglutide",
     tag: "PEPTIDE",
     description: "Buy Revion Semaglutide in the UK for human consumption. Trusted research-grade GLP-1 receptor agonist peptide supplied with clear documentation and UK compliance standards.",
-    image: "https://alluvipharmacy.co.uk/wp-content/uploads/2026/02/f9b58e30-5744-4165-8cbb-949d40b1fc5f.jpeg",
+    image: "/revion-semaglutide.webp",
     coaUrl: "/coa/placeholder.pdf",
     variants: [
       {
@@ -1267,7 +1122,7 @@ const rawProducts: Product[] = [
     name: "Revion Tirzepatide",
     tag: "PEPTIDE",
     description: "Order trusted, premium Revion Tirzepatide in the UK. Research-grade peptide for reliable metabolic studies and scientific experiments with fast UK delivery.",
-    image: "https://alluvipharmacy.co.uk/wp-content/uploads/2026/02/revion-pens-shadows.zip-4-1024x1024-1-7.webp",
+    image: "/revion-tirzepatide.webp",
     coaUrl: "/coa/placeholder.pdf",
     variants: [
       {
@@ -1294,23 +1149,112 @@ const rawProducts: Product[] = [
     supplyChain: "Directly sourced from trusted synthesizing partners."
   },
   {
-    slug: "vls-retatrutide",
-    name: "VLS Retatrutide",
+    slug: "revion-glow-blend-70mg",
+    name: "Revion Glow Blend 70mg UK",
     tag: "PEPTIDE",
-    description: "Buy VLS Retatrutide in the UK for human consumption. Trusted research-grade multi-agonist peptide supplied with clear documentation and UK compliance standards.",
-    image: "https://alluvipharmacy.co.uk/wp-content/uploads/2026/02/R-40mg_2_1024x1024-1-1.webp",
+    description: "Buy Revion Glow Blend 70mg UK from a trusted research peptide supplier. Premium peptide blend with quality formulation, secure ordering, and reliable service for laboratory research.",
+    image: "/revion-glow-blend-70mg.png",
     coaUrl: "/coa/placeholder.pdf",
     variants: [
       {
             id: "var_0",
-            name: "20mg",
+            name: "70mg",
             price: 155,
             savingsLabel: ""
-      },
+      }
+],
+    packageContents: "Pre-calibrated research device.",
+    storage: "Store as per manufacturer guidelines.",
+    supplyChain: "Directly sourced from trusted synthesizing partners."
+  },
+  {
+    slug: "revion-nad-1000mg",
+    name: "Revion NAD+ 1000mg UK",
+    tag: "PEPTIDE",
+    description: "Buy Revion NAD+ 1000mg in the UK from a trusted supplier. Explore premium NAD+ support with quality-focused sourcing, secure ordering, and reliable wellness product standards.",
+    image: "/revion-nad-1000mg.png",
+    coaUrl: "/coa/placeholder.pdf",
+    variants: [
       {
-            id: "var_1",
+            id: "var_0",
+            name: "1000mg",
+            price: 185,
+            savingsLabel: ""
+      }
+],
+    packageContents: "Pre-calibrated research device.",
+    storage: "Store as per manufacturer guidelines.",
+    supplyChain: "Directly sourced from trusted synthesizing partners."
+  },
+  {
+    slug: "vls-retatrutide-20mg-pen",
+    name: "VLS Retatrutide 20mg Pen",
+    tag: "PEPTIDE",
+    description: "Buy VLS Retatrutide 20mg Pen in the UK. Research-grade triple-agonist peptide supplied in a pre-calibrated device with clear documentation and fast UK delivery.",
+    image: "/vls-retatrutide-20mg.webp",
+    coaUrl: "/coa/placeholder.pdf",
+    variants: [
+      {
+            id: "var_0",
+            name: "20mg Pen",
+            price: 115,
+            savingsLabel: ""
+      }
+],
+    packageContents: "Pre-calibrated research device.",
+    storage: "Store as per manufacturer guidelines.",
+    supplyChain: "Directly sourced from trusted synthesizing partners."
+  },
+  {
+    slug: "vls-retatrutide-40mg",
+    name: "VLS Retatrutide 40mg",
+    tag: "PEPTIDE",
+    description: "Buy VLS Retatrutide 40mg in the UK. Research-grade triple-agonist peptide supplied in a pre-calibrated device with clear documentation and fast UK delivery.",
+    image: "/vls-retatrutide-40mg.webp",
+    coaUrl: "/coa/placeholder.pdf",
+    variants: [
+      {
+            id: "var_0",
             name: "40mg",
-            price: 275,
+            price: 160,
+            savingsLabel: ""
+      }
+],
+    packageContents: "Pre-calibrated research device.",
+    storage: "Store as per manufacturer guidelines.",
+    supplyChain: "Directly sourced from trusted synthesizing partners."
+  },
+  {
+    slug: "vls-tirzepatide-20-mg-pen",
+    name: "VLS Tirzepatide 20 mg Pen",
+    tag: "PEPTIDE",
+    description: "Buy VLS Tirzepatide 20 mg Pen in the UK. Research-grade dual GIP/GLP-1 receptor agonist peptide supplied in a pre-calibrated device with clear documentation and fast UK delivery.",
+    image: "/vls-tirzepatide-20mg.webp",
+    coaUrl: "/coa/placeholder.pdf",
+    variants: [
+      {
+            id: "var_0",
+            name: "20mg Pen",
+            price: 100,
+            savingsLabel: ""
+      }
+],
+    packageContents: "Pre-calibrated research device.",
+    storage: "Store as per manufacturer guidelines.",
+    supplyChain: "Directly sourced from trusted synthesizing partners."
+  },
+  {
+    slug: "vls-semaglutide-injection",
+    name: "VLS Semaglutide Injection",
+    tag: "PEPTIDE",
+    description: "Buy VLS Semaglutide Injection in the UK. Research-grade GLP-1 receptor agonist peptide supplied in a pre-calibrated device with clear documentation and fast UK delivery.",
+    image: "/vls-semaglutide-injection.webp",
+    coaUrl: "/coa/placeholder.pdf",
+    variants: [
+      {
+            id: "var_0",
+            name: "1 Pen",
+            price: 110,
             savingsLabel: ""
       }
 ],
@@ -1387,13 +1331,7 @@ const rawProducts: Product[] = [
   }
 ];
 
-export const products: Product[] = rawProducts.map((product) => ({
-  ...product,
-  variants: product.variants.map((v) => ({
-    ...v,
-    price: Math.round(v.price * 0.65 * 100) / 100,
-  })),
-}));
+export const products: Product[] = rawProducts;
 
 export const faqs: FAQ[] = [
   { question: "What are your shipping fees?", answer: "Shipping is a flat rate of £9.99 for all destinations (including the UK, Europe, Australia, and Ireland).", category: "Delivery" },
